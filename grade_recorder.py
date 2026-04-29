@@ -1,7 +1,8 @@
 import json
 import os
 
-DATA_FILE = "grades.json"
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_FILE = os.path.join(SCRIPT_DIR, "grades.json")
 
 
 def load_data():
